@@ -6,6 +6,9 @@ summary: "How a whole community, in the spirit of Ubuntu, kept Dorothy in school
 image: "images/stories/01-dorothy-family.jpg"
 ---
 
+
+{{< kw-hide-cover 01-dorothy-family_ >}}
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -39,12 +42,12 @@ image: "images/stories/01-dorothy-family.jpg"
 
   <!-- Logo -->
   <tr><td align="center" style="padding:24px 0 18px 0;">
-    <a href="https://www.kenyaworks.org"><img src="images/kenya-works-logo.png" width="200" alt="Kenya Works" style="width:200px;"></a>
+    <a href="https://www.kenyaworks.org"><img src="https://www.kenyaworks.org/documents/kenya-works-logo.png" width="200" alt="Kenya Works" style="width:200px;"></a>
   </td></tr>
 
   <!-- Photo 1: hero -->
   <tr><td>
-    <a href="https://www.kenyaworks.org/the-wedding-that-never-happened/"><img src="images/01-dorothy-family.jpg" class="fluid" width="600" alt="Dorothy with her family in Magadi, Kajiado County" style="width:600px;"></a>
+    <a href="https://www.kenyaworks.org/the-wedding-that-never-happened/"><img src="https://www.kenyaworks.org/documents/01-dorothy-family.jpg" class="fluid" width="600" alt="Dorothy with her family in Magadi, Kajiado County" style="width:600px;"></a>
   </td></tr>
   <tr><td class="pad" style="padding:8px 40px 0 40px;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#777777;font-style:italic;">Dorothy with her family in Magadi, Kajiado County.</td></tr>
 
@@ -76,7 +79,7 @@ image: "images/stories/01-dorothy-family.jpg"
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f3ec;">
       <tr>
         <td class="col col-img" width="200" valign="top" style="width:200px;padding:0;">
-          <img src="images/03-david.jpg" class="fluid" width="200" alt="David, Dorothy's father" style="width:200px;">
+          <img src="https://www.kenyaworks.org/documents/03-david.jpg" class="fluid" width="200" alt="David, Dorothy's father" style="width:200px;">
         </td>
         <td class="col" valign="middle" style="padding:20px 22px;font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.45;color:#1f3d73;font-style:italic;">
           "I would not give her out because I have seen the impact of education. A girl can uplift her family after achieving her dreams."
@@ -100,7 +103,7 @@ image: "images/stories/01-dorothy-family.jpg"
 
   <!-- Photo 3: Dorothy and Nancy -->
   <tr><td class="pad" style="padding:0 40px;">
-    <img src="images/02-dorothy-and-nancy.jpg" class="fluid" width="520" alt="Dorothy in her school uniform with her mother, Nancy" style="width:520px;">
+    <img src="https://www.kenyaworks.org/documents/02-dorothy-and-nancy.jpg" class="fluid" width="520" alt="Dorothy in her school uniform with her mother, Nancy" style="width:520px;">
   </td></tr>
   <tr><td class="pad" style="padding:8px 40px 0 40px;font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#777777;font-style:italic;">Dorothy, in her school uniform, with her mother, Nancy.</td></tr>
 
