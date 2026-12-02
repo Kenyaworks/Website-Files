@@ -11,7 +11,7 @@ image: "images/stories/01-dorothy-family.jpg"
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>It took all of us to keep Dorothy in school | Kenya Works</title>
+<title>In the Spirit of Ubuntu | Kenya Works</title>
 <style>
   body { margin:0; padding:0; background:#f1ede4; }
   img { border:0; display:block; max-width:100%; height:auto; }
@@ -51,7 +51,7 @@ image: "images/stories/01-dorothy-family.jpg"
   <!-- Headline -->
   <tr><td class="pad" style="padding:26px 40px 0 40px;">
     <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:2px;color:#d9822b;font-weight:bold;text-transform:uppercase;">Our story</div>
-    <h1 style="margin:8px 0 0 0;font-family:Georgia,'Times New Roman',serif;font-size:36px;line-height:1.15;color:#1f3d73;font-weight:bold;">It took all of us to keep Dorothy in school</h1>
+    <h1 style="margin:8px 0 0 0;font-family:Georgia,'Times New Roman',serif;font-size:36px;line-height:1.15;color:#1f3d73;font-weight:bold;">In the Spirit of Ubuntu</h1>
   </td></tr>
 
   <!-- Body -->
