@@ -1,3 +1,11 @@
+---
+title: "It took all of us to keep Dorothy in school"
+date: 2026-12-02
+tags: ["community-works", "education-works"]
+summary: ""
+image: "images/stories/"
+---
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
