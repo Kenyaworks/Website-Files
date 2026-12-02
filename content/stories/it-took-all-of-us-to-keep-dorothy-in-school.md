@@ -2,8 +2,8 @@
 title: "It took all of us to keep Dorothy in school"
 date: 2026-12-02
 tags: ["community-works", "education-works"]
-summary: ""
-image: "images/stories/"
+summary: "How a whole community, in the spirit of Ubuntu, kept Dorothy in school."
+image: "images/stories/01-dorothy-family.jpg"
 ---
 
 <!DOCTYPE html>
