@@ -18,6 +18,6 @@ Our Scholarship Program Office is reviewing the applications received. We will c
 
 ## Questions?
 
-Call **0720 933 764** (Homa Bay) or **0720 783 616 / 0768 755 781** (Ongata Rongai).
+Call **0720 933 764** (Homa Bay) or **0758 813 288 / 0768 755 781** (Ongata Rongai).
 
 {{< kw-story-end >}}
