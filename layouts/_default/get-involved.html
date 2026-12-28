@@ -218,32 +218,35 @@
     </div>
     <div class="grid md:grid-cols-3 gap-6">
       <div style="background:white; border-radius:1rem; padding:2rem; box-shadow:0 2px 12px rgba(0,0,0,0.07); border-top:4px solid var(--kw-education); display:flex; flex-direction:column;">
-        <h3 style="font-size:1.25rem; color:var(--kw-education); margin-bottom:0.75rem;">Primary School</h3>
+        <h3 style="font-size:1.25rem; color:var(--kw-education); margin-bottom:0.5rem;">Primary School</h3>
+        <div style="margin-bottom:1rem;"><span style="font-family:'Playfair Display',serif; font-size:2rem; font-weight:700; color:var(--kw-education);">{{ .Site.Params.sponsorPrimaryAmount }}</span> <span style="color:var(--kw-text-muted); font-size:0.875rem;">per year · Grade 9 and below</span></div>
         <ul style="color:var(--kw-text-muted); font-size:0.875rem; line-height:1.75; padding-left:1.25rem; margin-bottom:1.5rem; flex:1;">
           <li>School fees for the full year</li>
           <li>Uniform and shoes</li>
           <li>Textbooks and school supplies</li>
           <li>Mentorship and life skills support</li>
         </ul>
-        <a href="{{ .Site.Params.sponsorURL }}" class="btn-primary" style="background:var(--kw-education); display:block; text-align:center;" target="_blank" rel="noopener">Sponsor a Primary Student →</a>
+        <a href="{{ .Site.Params.sponsorPrimaryURL | default .Site.Params.sponsorURL }}" class="btn-primary" style="background:var(--kw-education); display:block; text-align:center;" target="_blank" rel="noopener">Sponsor a Primary Student →</a>
       </div>
       <div style="background:white; border-radius:1rem; padding:2rem; box-shadow:0 2px 12px rgba(0,0,0,0.07); border-top:4px solid var(--kw-primary); display:flex; flex-direction:column;">
-        <h3 style="font-size:1.25rem; color:var(--kw-primary); margin-bottom:0.75rem;">Secondary School</h3>
+        <h3 style="font-size:1.25rem; color:var(--kw-primary); margin-bottom:0.5rem;">Secondary School</h3>
+        <div style="margin-bottom:1rem;"><span style="font-family:'Playfair Display',serif; font-size:2rem; font-weight:700; color:var(--kw-primary);">{{ .Site.Params.sponsorSecondaryAmount }}</span> <span style="color:var(--kw-text-muted); font-size:0.875rem;">per year · Grade 10 and above</span></div>
         <ul style="color:var(--kw-text-muted); font-size:0.875rem; line-height:1.75; padding-left:1.25rem; margin-bottom:1.5rem; flex:1;">
           <li>Tuition and school fees.</li>
           <li>Books,supplies, and learning materials.</li>
           <li>Mentorship and life skills support</li>
         </ul>
-        <a href="{{ .Site.Params.sponsorURL }}" class="btn-primary" style="background:var(--kw-primary); display:block; text-align:center;" target="_blank" rel="noopener">Sponsor a Secondary Student →</a>
+        <a href="{{ .Site.Params.sponsorSecondaryURL | default .Site.Params.sponsorURL }}" class="btn-primary" style="background:var(--kw-primary); display:block; text-align:center;" target="_blank" rel="noopener">Sponsor a Secondary Student →</a>
       </div>
       <div style="background:white; border-radius:1rem; padding:2rem; box-shadow:0 2px 12px rgba(0,0,0,0.07); border-top:4px solid var(--kw-accent); display:flex; flex-direction:column;">
-        <h3 style="font-size:1.25rem; color:var(--kw-accent); margin-bottom:0.25rem;">Post-Secondary Education</h3>
+        <h3 style="font-size:1.25rem; color:var(--kw-accent); margin-bottom:0.5rem;">Post-Secondary Education</h3>
+        <div style="margin-bottom:1rem;"><span style="font-family:'Playfair Display',serif; font-size:2rem; font-weight:700; color:var(--kw-accent);">{{ .Site.Params.sponsorUniversityAmount }}</span> <span style="color:var(--kw-text-muted); font-size:0.875rem;">depends on the school and program</span></div>
         <ul style="color:var(--kw-text-muted); font-size:0.875rem; line-height:1.75; padding-left:1.25rem; margin-bottom:1.5rem; flex:1;">
           <li>Tuition and school fees.</li>
           <li>Books,supplies, and learning materials.</li>
           <li>Mentorship and life skills support</li>
         </ul>
-        <a href="{{ .Site.Params.sponsorURL }}" class="btn-primary" style="background:var(--kw-accent); display:block; text-align:center;" target="_blank" rel="noopener">Sponsor a University Student →</a>
+        <a href="{{ .Site.Params.sponsorUniversityURL | default .Site.Params.sponsorURL }}" class="btn-primary" style="background:var(--kw-accent); display:block; text-align:center;" target="_blank" rel="noopener">Sponsor a University Student →</a>
       </div>
     </div>
   </div>

@@ -16,6 +16,17 @@ paginate = 9
   # site; after the DNS cutover to GitHub Pages they 404 against this site.
   donateURL   = "https://secure.givelively.org/donate/kenyaworks-org"
   sponsorURL  = "https://secure.givelively.org/donate/kenyaworks-org"
+  # Per-level Sponsor buttons. Each falls back to sponsorURL while empty.
+  # The generic donate page cannot know which level was clicked, so for the
+  # form to show the right amount, create a GiveLively campaign per level
+  # (preset amount) and paste its URL here.
+  sponsorPrimaryURL    = ""
+  sponsorSecondaryURL  = ""
+  sponsorUniversityURL = ""
+  # Annual sponsorship cost shown on each card (2025 fee increase).
+  sponsorPrimaryAmount    = "$375"
+  sponsorSecondaryAmount  = "$600"
+  sponsorUniversityAmount = "Varies"
   fundraiseURL = "https://secure.givelively.org/donate/kenyaworks-org/child-not-bride-endchildmarriage/fundraisers/new"
   ein          = "05-0623727"
   # hosted_button_id from paypal.com -> Tools -> PayPal Buttons -> Donate
